@@ -11,7 +11,7 @@ edition = "2021"
 [dependencies]
 
 [dev-dependencies]
-criterion = "0.5"
+criterion = { version = "6.2.0", package = "codspeed-criterion-compat" }
 proptest = "1"
 poptrie-test-util = { path = "test-util", features = ["proptest"] }
 

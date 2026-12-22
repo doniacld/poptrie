@@ -1,5 +1,7 @@
 # Poptrie
 
+[![CodSpeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json)](https://app.codspeed.io/doniacld/poptrie?utm_source=badge)
+
 A poptrie is a data structure and set of algorithms for performing longest
 prefix match of an IP address over a set of IP prefixes. Its primary use is
 implementing routing tables.
@@ -29,3 +31,18 @@ constant scaling.
 │ 10,000 │ 10.3 ns │ 32 µs  │ 3,100x  │
 └────────┴─────────┴────────┴─────────┘
 ````
+
+## Benchmarks
+
+Benchmarks live in `benches/lookup.rs` and use criterion. Run them locally
+with `cargo bench`.
+
+They also run on every pull request and on `main` with
+[CodSpeed](https://codspeed.io), in CPU simulation mode, through
+`.github/workflows/codspeed.yml`. To run them the same way locally:
+
+```
+cargo install cargo-codspeed
+cargo codspeed build
+cargo codspeed run
+```
