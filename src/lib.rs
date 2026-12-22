@@ -530,7 +530,7 @@ macro_rules! construct {
 
                 // Add this tree's children count to the offset for subsequent trees
                 child_offset += subsubforest.len() as u64;
-                subforest.extend_from_slice(&subsubforest);
+                subforest.extend(subsubforest);
             }
             ioff += subforest.len() as u64;
             forest = subforest;
